@@ -1,5 +1,8 @@
 {
   "rewrites": [
     { "source": "/(.*)", "destination": "/index.html" }
-  ]
+  ],
+  "env": {
+    "VITE_APP_URL": "https://crystal-sport-v3-git-main-gnets-projects-2037baf0.vercel.app"
+  }
 }
